@@ -1,0 +1,10 @@
+# 64-bit CPython 3.9-3.12, Windows/macOS. Windows GUI requires Tcl/Tk.
+numpy==2.0.2
+scipy==1.13.1
+matplotlib==3.9.4
+pyserial==3.5
+pandas==2.3.3
+Pillow==11.3.0
+scikit-learn==1.6.1
+joblib==1.5.3
+openpyxl==3.1.5

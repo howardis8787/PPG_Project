@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/*.py
+!/*.command
+!/*.bat
+!/requirements.txt
+!/README*.md
+!/tests/
+!/tests/*.py
